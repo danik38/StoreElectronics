@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+
+# файл с паролем от базы
+src/main/resources/db.properties
